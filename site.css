@@ -54,3 +54,5 @@ footer p { margin: 4px 0; }
   .hero { padding-bottom: 28px; }
   main > section + section { margin-block: 30px; }
 }
+
+.platforms h3 { display: flex; align-items: center; gap: 10px; }

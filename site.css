@@ -16,6 +16,8 @@
 }
 
 * { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: hidden; }
+img { max-width: 100%; }
 body {
   margin: 0;
   background: #ffffff;
@@ -133,11 +135,13 @@ a:hover {
   text-decoration-color: var(--teal-ink);
 }
 
-.hero-art-wrap { position: relative; }
+.hero-art-wrap { position: relative; min-width: 0; max-width: 100%; }
 .art-stage {
   position: relative;
   width: 100%;
+  max-width: 100%;
   aspect-ratio: 3 / 2;
+  overflow: hidden;
 }
 .art-stage img {
   display: block;
@@ -342,7 +346,8 @@ footer .inline-links { margin-top: 14px; }
 @media (max-width: 900px) {
   .wrap { padding-inline: 20px; }
   .hero { padding-block: 36px 40px; }
-  .hero-grid, .themes-grid, .feature-row, .archives-grid { grid-template-columns: 1fr; gap: 28px; }
+  .hero-grid, .themes-grid, .feature-row, .archives-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .hero h1 { font-size: clamp(2.1rem, 8.5vw, 2.8rem); }
   .section { padding-block: 42px; }
-  .paper-row { grid-template-columns: 1fr; }
+  .paper-row { grid-template-columns: minmax(0, 1fr); }
 }

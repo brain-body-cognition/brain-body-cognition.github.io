@@ -3,51 +3,178 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Brain, Body &amp; Cognition Group | University of Hull</title>
+  <title>Brain, Body &amp; Cognition | University of Hull</title>
+  <meta name="description" content="Brain, Body &amp; Cognition at the University of Hull studies how physiological rhythms, perceptual-motor behaviour, and neural activity interact across human cognition and health.">
   <link rel="icon" href="assets/bbc-logo.png">
   <link rel="stylesheet" href="site.css">
+  <script src="hero.js" defer></script>
   <script src="papers.js" defer></script>
 </head>
 <body>
-<header class="wp-topbar"><div class="wrap bar">
-  <a class="brand" href="https://brain-body-cognition.github.io/"><img src="assets/bbc-logo.png" alt="" width="30" height="30">Brain, Body &amp; Cognition</a>
-  <nav aria-label="Group links">
-    <a href="https://brain-body-cognition.github.io/papers/">Papers</a>
-    <a href="https://brain-body-cognition.github.io/phrenic/">phrenic</a>
-    <a href="https://brain-body-cognition.github.io/neuroresp/">neuroresp</a>
-    <a href="https://github.com/brain-body-cognition">GitHub</a>
-  </nav>
-</div></header>
-<main class="wrap">
+  <header class="wp-topbar">
+    <div class="wrap bar">
+      <a class="brand" href="https://brain-body-cognition.github.io/" aria-current="page">
+        <img src="assets/bbc-logo.png" alt="" width="30" height="30">
+        <span>Brain, Body &amp; Cognition</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Site links">
+        <a href="https://brain-body-cognition.github.io/papers/">Papers</a>
+        <a href="https://brain-body-cognition.github.io/phrenic/">phrenic</a>
+        <a href="https://brain-body-cognition.github.io/neuroresp/">neuroresp</a>
+        <a href="https://github.com/brain-body-cognition">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
   <section class="hero">
-    <h1>Brain, Body &amp; Cognition Group</h1>
-    <p class="affiliation">University of Hull, led by <a href="https://shanelindsay.github.io/">Shane Lindsay</a></p>
-    <p class="mission">The Brain, Body &amp; Cognition Group at the University of Hull studies how physiological rhythms, perceptual-motor behaviour, and neural activity interact across human cognition and health. We combine open physiological and neuroimaging archives, measurement and modelling software, and laboratory experiments.</p>
-    <div class="actions"><a href="https://brain-body-cognition.github.io/papers/">Browse Papers →</a><a href="https://brain-body-cognition.github.io/phrenic/">phrenic web</a><a href="https://github.com/brain-body-cognition">GitHub Organisation</a></div>
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Brain, Body &amp; Cognition</h1>
+        <p class="hero-sub">Research programme at the University of Hull, led by <a href="https://shanelindsay.github.io/">Shane Lindsay</a></p>
+        <p class="hero-mission">We study how physiological rhythms, perceptual-motor behaviour, and neural activity interact across human cognition and health, combining harmonised physiological and neuroimaging archives, open measurement software, and laboratory experiments.</p>
+        <div class="hero-links">
+          <a class="primary-link" href="https://brain-body-cognition.github.io/papers/">Explore papers &rarr;</a>
+          <a href="https://brain-body-cognition.github.io/phrenic/">phrenic web</a>
+          <a href="https://github.com/brain-body-cognition">GitHub</a>
+        </div>
+      </div>
+
+      <div class="hero-art-wrap">
+        <div class="art-stage">
+          <img src="assets/hero-art.png" alt="Anatomical engravings of brain, eye, and lungs linked by live physiological traces">
+          <canvas id="bridge-canvas" width="960" height="640" aria-hidden="true"></canvas>
+        </div>
+        <div class="art-controls">
+          <div class="state-tabs" role="group" aria-label="Live physiological state">
+            <button type="button" class="state-tab active" data-state="rest">Quiet rest</button>
+            <button type="button" class="state-tab" data-state="sigh">Deep sigh</button>
+            <button type="button" class="state-tab" data-state="load">Cognitive load</button>
+          </div>
+          <a class="art-link" href="https://brain-body-cognition.github.io/phrenic/">Open in phrenic web &rarr;</a>
+        </div>
+      </div>
+    </div>
   </section>
-  <section><h2>Research themes</h2><div class="themes">
-    <article><h3>Physiology, Breathing &amp; Brain–Body Coupling</h3><p>How breathing, cardiac activity, and pupil dynamics interact with attention, memory, brain activity, and health.</p></article>
-    <article><h3>Language, Eye Movements, Sleep &amp; Memory</h3><p>Word learning and lexical integration, eye tracking in language comprehension and reading, verbal fluency, visual attention, and the role of sleep in memory consolidation.</p></article>
-    <article><h3>Physiological Measurement &amp; Neuroimaging Methods</h3><p>Recovering breathing from fMRI, MEG, and fNIRS, removing physiological artefacts from brain scans, validating peripheral sensors, and forward modelling of how breathing appears across recording modalities.</p></article>
-    <article><h3>Open Data Infrastructure &amp; Quantitative Methods</h3><p>Harmonised multi-cohort archives (HARP, HERA), preregistered replications, measurement precision, meta-analysis, and within-participant experimental design.</p></article>
-  </div></section>
-  <section><h2>Open software &amp; data platforms</h2><div class="platforms">
-    <article><h3><img src="assets/logos/phrenic-icon-light.svg" width="40" height="30" alt="">phrenic</h3><p>Direct respiratory landmark, pause, and event detection with HTML quality reports, alongside mechanistic forward modelling of breathing across physiological sensors and an interactive browser simulator installable as an offline web app (PWA).</p>
-    <div class="links"><a href="https://brain-body-cognition.github.io/phrenic/">phrenic web</a><a href="https://brain-body-cognition.github.io/phrenic/docs/detection/">phrenic detect</a><a href="https://brain-body-cognition.github.io/phrenic/docs/">Docs</a><a href="https://github.com/brain-body-cognition/phrenic">GitHub</a><a href="https://pypi.org/project/phrenic/">PyPI</a></div></article>
-    <article><h3><img src="assets/logos/neuroresp-icon-light.svg" width="40" height="30" alt="">neuroresp</h3><p>Open-source Python toolkit for recovering breathing indirectly from brain scans and pulse sensors (fMRI, MEG, fNIRS, and PPG) and removing respiratory artefacts from neuroimaging data (Zenodo DOI <a href="https://doi.org/10.5281/zenodo.24832244">10.5281/zenodo.24832244</a>).</p>
-    <div class="links"><a href="https://brain-body-cognition.github.io/neuroresp/">Docs</a><a href="https://brain-body-cognition.github.io/neuroresp/explainers/respiratory-motion/">Motion Explainer</a><a href="https://github.com/brain-body-cognition/neuroresp">GitHub</a><a href="https://pypi.org/project/neuroresp/">PyPI</a></div></article>
-    <article><h3><img src="assets/logos/harp-icon-light.svg" width="40" height="30" alt="">HARP</h3><p><em>Harmonised Archive of Respiratory Physiology</em>: Parquet, DuckDB, and BIDS-physio archive unifying open and local-completion respiratory cohorts with queryable study designs and machine-checked errata.</p>
-    <div class="links"><a href="https://huggingface.co/datasets/brain-body-cognition/harp-public">Public Dataset</a><a href="https://github.com/brain-body-cognition/harp">GitHub</a></div></article>
-    <article id="hera"><h3><img src="assets/logos/hera-icon-light.svg" width="40" height="30" alt="">HERA</h3><p><em>Harmonised Eye-tracking &amp; Reading Archive</em>: Parquet and DuckDB archive unifying reading eye-movement corpora, lexical norms, and study designs across R, Python, and Julia (public release in preparation).</p></article>
-  </div></section>
-  <section><h2>Recent papers</h2><div id="papers">
-    <article><p class="meta">Working Paper 2026-01</p><h3><a href="https://brain-body-cognition.github.io/papers/phrenic-detection-qc/">Sensor-Aware Respiratory Landmark Detection, Timing Uncertainty, and Automated Quality Control Across Modalities</a></h3></article>
-  </div><p><a href="https://brain-body-cognition.github.io/papers/">View all papers →</a></p></section>
-</main>
-<footer><div class="wrap"><h2>People &amp; contact</h2>
-  <p><strong>Shane Lindsay</strong>, Principal Investigator, University of Hull</p>
-  <p>We welcome enquiries from collaborators and prospective PhD or MRes students.</p>
-  <div class="links"><a href="https://shanelindsay.github.io/">Personal website</a><a href="https://www.hull.ac.uk/staff-directory/shane-lindsay">University profile</a><a href="https://scholar.google.co.uk/citations?user=tTSUv-sAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0002-0068-3468">ORCID</a><a href="mailto:S.Lindsay@hull.ac.uk">S.Lindsay@hull.ac.uk</a></div>
-</div></footer>
+
+  <main class="wrap">
+    <section class="section">
+      <div class="section-head">
+        <h2>Research themes</h2>
+      </div>
+      <div class="themes-grid">
+        <article class="theme-item">
+          <h3>Physiology, Breathing &amp; Brain–Body Coupling</h3>
+          <p>How breathing, cardiac activity, and pupil dynamics interact with attention, memory, brain activity, and health.</p>
+        </article>
+        <article class="theme-item">
+          <h3>Language, Eye Movements, Sleep &amp; Memory</h3>
+          <p>Word learning and lexical integration, eye tracking in language comprehension and reading, verbal fluency, visual attention, and sleep-dependent consolidation.</p>
+        </article>
+        <article class="theme-item">
+          <h3>Physiological Measurement &amp; Neuroimaging Methods</h3>
+          <p>Recovering breathing from fMRI, MEG, and fNIRS, removing physiological artefacts from brain scans, validating peripheral sensors, and forward modelling across modalities.</p>
+        </article>
+        <article class="theme-item">
+          <h3>Open Data Infrastructure &amp; Quantitative Methods</h3>
+          <p>Harmonised multi-cohort archives (HARP, HERA), preregistered replications, measurement precision, meta-analysis, and within-participant experimental design.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Open software &amp; data</h2>
+      </div>
+
+      <div class="feature-row">
+        <div>
+          <img class="lockup" src="assets/logos/phrenic-lockup-light.svg" alt="phrenic">
+          <p>Direct respiratory landmark, pause, and event detection with HTML quality reports, paired with mechanistic forward modelling across physiological sensors and an interactive browser simulator installable as an offline web app (PWA).</p>
+          <div class="inline-links">
+            <a href="https://brain-body-cognition.github.io/phrenic/">phrenic web</a>
+            <a href="https://brain-body-cognition.github.io/phrenic/docs/detection/">phrenic detect</a>
+            <a href="https://brain-body-cognition.github.io/phrenic/docs/">Docs</a>
+            <a href="https://github.com/brain-body-cognition/phrenic">GitHub</a>
+            <a href="https://pypi.org/project/phrenic/">PyPI</a>
+          </div>
+        </div>
+        <a class="feature-media" href="https://brain-body-cognition.github.io/phrenic/#mode=lab" aria-label="Open phrenic web Lab Monitors view">
+          <img src="assets/phrenic-web-lab.png" alt="phrenic web Lab Monitors view showing live respiratory, capnography, and ECG waveforms beside 3D lungs and loops" loading="lazy">
+        </a>
+      </div>
+
+      <div class="feature-row">
+        <div>
+          <img class="lockup" src="assets/logos/neuroresp-lockup-light.svg" alt="neuroresp">
+          <p>Python toolkit for recovering breathing indirectly from brain scans and pulse sensors (fMRI, MEG, fNIRS, and PPG) and removing respiratory artefacts from neuroimaging data.</p>
+          <div class="inline-links">
+            <a href="https://brain-body-cognition.github.io/neuroresp/">Docs</a>
+            <a href="https://brain-body-cognition.github.io/neuroresp/explainers/respiratory-motion/">Motion Explainer</a>
+            <a href="https://github.com/brain-body-cognition/neuroresp">GitHub</a>
+            <a href="https://pypi.org/project/neuroresp/">PyPI</a>
+            <a href="https://doi.org/10.5281/zenodo.24832244">Zenodo DOI</a>
+          </div>
+        </div>
+        <a class="feature-media" href="https://brain-body-cognition.github.io/neuroresp/" aria-label="Explore neuroresp documentation">
+          <img src="assets/neuroresp-real-overlays.png" alt="Real human recordings comparing 7T fMRI, single-band TR 2.0 s fMRI, and ECG-derived breathing against direct belts and CO2" loading="lazy">
+        </a>
+      </div>
+
+      <div class="archives-grid">
+        <div>
+          <img class="lockup" src="assets/logos/harp-lockup-light.svg" alt="HARP">
+          <p><em>Harmonised Archive of Respiratory Physiology</em>: Parquet, DuckDB, and BIDS-physio archive unifying open and local-completion respiratory cohorts with queryable study designs and machine-checked errata.</p>
+          <div class="inline-links">
+            <a href="https://huggingface.co/datasets/brain-body-cognition/harp-public">Public dataset</a>
+            <a href="https://github.com/brain-body-cognition/harp">GitHub</a>
+          </div>
+        </div>
+        <div id="hera">
+          <img class="lockup" src="assets/logos/hera-lockup-light.svg" alt="HERA">
+          <p><em>Harmonised Eye-tracking &amp; Reading Archive</em>: companion Parquet and DuckDB archive unifying reading eye-movement corpora, lexical norms, and study designs across R, Python, and Julia (public release in preparation).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Recent papers</h2>
+        <a href="https://brain-body-cognition.github.io/papers/">View all papers &rarr;</a>
+      </div>
+      <div id="papers">
+        <div class="paper-row">
+          <span class="paper-meta">Working Paper 2026-02</span>
+          <h3><a href="https://brain-body-cognition.github.io/papers/recent-remote-cue-generalisation/">Distinguishing recent from remote memory through cue generalisation</a></h3>
+        </div>
+        <div class="paper-row">
+          <span class="paper-meta">Working Paper 2026-01</span>
+          <h3><a href="https://brain-body-cognition.github.io/papers/phrenic-detection-qc/">Sensor-Aware Respiratory Landmark Detection, Timing Uncertainty, and Automated Quality Control Across Modalities</a></h3>
+        </div>
+        <div class="paper-row">
+          <span class="paper-meta">Journal of Memory and Language, 2027</span>
+          <h3><a href="https://brain-body-cognition.github.io/papers/lindsay-2027-fast-mapping-accelerate-lexical/">Does fast mapping accelerate lexical integration? Evidence from spoken and written novel words</a></h3>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Contact</h2>
+        <p><strong>Shane Lindsay</strong>, University of Hull</p>
+        <div class="inline-links">
+          <a href="https://shanelindsay.github.io/">Personal website</a>
+          <a href="https://www.hull.ac.uk/staff-directory/shane-lindsay">University profile</a>
+          <a href="https://scholar.google.co.uk/citations?user=tTSUv-sAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://orcid.org/0000-0002-0068-3468">ORCID</a>
+          <a href="mailto:S.Lindsay@hull.ac.uk">S.Lindsay@hull.ac.uk</a>
+        </div>
+      </div>
+      <a href="https://www.hull.ac.uk/" aria-label="University of Hull">
+        <img class="hull-lockup" src="assets/hull-logo.svg" alt="University of Hull">
+      </a>
+    </div>
+  </footer>
 </body>
 </html>

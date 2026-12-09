@@ -17,10 +17,13 @@ body { margin: 0; }
 .wrap { max-width: 1040px; margin: auto; padding-inline: 24px; }
 .wp-topbar { border-bottom: 2px solid #01cfba; background: var(--navy); color: white; }
 .bar, nav, .brand, .actions, .links { display: flex; align-items: center; flex-wrap: wrap; }
-.bar { padding-block: 12px; justify-content: space-between; gap: 8px 24px; }
-.brand { gap: 10px; color: white; font-weight: 600; font-size: .94rem; }
+.bar { padding-block: 10px; justify-content: space-between; gap: 8px 24px; }
+.brand { gap: 10px; color: white; font-weight: 600; font-size: .94rem; letter-spacing: -0.01em; }
+.brand img { display: block; flex-shrink: 0; }
 nav { gap: 8px 20px; }
-nav a { color: #d9e0e7; font-size: .85rem; }
+nav a { color: rgba(255, 255, 255, 0.78); font-size: .85rem; font-weight: 500; transition: color 0.15s ease; }
+nav a:hover, nav a.active, nav a[aria-current="page"] { color: #ffffff; text-decoration: none; }
+nav a.active, nav a[aria-current="page"] { font-weight: 600; }
 header a, .actions a { text-decoration: none; }
 a { color: var(--teal); text-underline-offset: .17em; }
 a:hover { text-decoration: underline; }

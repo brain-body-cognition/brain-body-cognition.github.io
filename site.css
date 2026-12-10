@@ -254,13 +254,6 @@ a:hover {
   width: auto;
   margin-bottom: 14px;
 }
-.feature-title {
-  font-family: var(--serif);
-  font-weight: 600;
-  font-size: 1.75rem;
-  line-height: 1.15;
-  margin: 0 0 14px;
-}
 .feature-row p {
   margin: 0 0 16px;
   font-size: 0.96rem;

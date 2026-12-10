@@ -1,10 +1,10 @@
-async function loadRecentPapers() {
-  const base = 'https://brain-body-cognition.github.io/papers/';
+async function loadRecentOutputs() {
+  const base = 'https://brain-body-cognition.github.io/outputs/';
   const response = await fetch(base + 'catalog.json');
   if (!response.ok) return;
-  const { papers } = await response.json();
+  const { outputs } = await response.json();
   const frag = document.createDocumentFragment();
-  for (const paper of papers.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 4)) {
+  for (const paper of outputs.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 4)) {
     if (!paper.title || !paper.urls?.html?.startsWith(base)) continue;
     const row = document.createElement('div');
     row.className = 'paper-row';
@@ -15,7 +15,7 @@ async function loadRecentPapers() {
     } else if (paper.venue && paper.year) {
       meta.textContent = paper.venue + ', ' + paper.year;
     } else {
-      meta.textContent = paper.year ? String(paper.year) : (paper.date || '');
+      meta.textContent = paper.resource_type === 'dataset' ? 'Dataset, ' + paper.year : (paper.year ? String(paper.year) : (paper.date || ''));
     }
     const heading = document.createElement('h3');
     const link = document.createElement('a');
@@ -28,4 +28,4 @@ async function loadRecentPapers() {
   const host = document.getElementById('papers');
   if (host && frag.childElementCount) host.replaceChildren(frag);
 }
-loadRecentPapers().catch(() => {});
+loadRecentOutputs().catch(() => {});

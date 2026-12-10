@@ -1,6 +1,6 @@
 async function loadRecentOutputs() {
   const base = 'https://brain-body-cognition.github.io/outputs/';
-  const response = await fetch(base + 'catalog.json');
+  const response = await fetch(base + 'catalog.json', { cache: 'no-cache' });
   if (!response.ok) return;
   const { outputs } = await response.json();
   const frag = document.createDocumentFragment();

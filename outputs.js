@@ -15,7 +15,7 @@ async function loadRecentOutputs() {
     } else if (paper.venue && paper.year) {
       meta.textContent = paper.venue + ', ' + paper.year;
     } else {
-      meta.textContent = paper.resource_type === 'dataset' ? 'Dataset, ' + paper.year : (paper.year ? String(paper.year) : (paper.date || ''));
+      meta.textContent = paper.resource_type === 'dataset' ? 'Dataset, ' + paper.year : paper.resource_type === 'software' ? 'Software, ' + paper.year + (paper.version ? ' · v' + paper.version : '') : (paper.year ? String(paper.year) : (paper.date || ''));
     }
     const heading = document.createElement('h3');
     const link = document.createElement('a');

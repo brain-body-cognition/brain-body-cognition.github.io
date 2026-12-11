@@ -84,7 +84,7 @@
 
     <section class="section">
       <div class="section-head">
-        <h2>Open software &amp; data</h2>
+        <h2>Physiological measurement and modelling</h2>
       </div>
 
       <div class="feature-row">
@@ -121,14 +121,48 @@
         </a>
       </div>
 
+    </section>
+
+    <section class="section" id="research-infrastructure">
+      <div class="section-head">
+        <h2>Research infrastructure</h2>
+      </div>
+      <p>Scientific evidence takes many forms, from eye movements and respiratory waveforms to participant responses and results reported in papers. These projects share a common research data specification so that evidence can be preserved, reanalysed and synthesised across studies.</p>
+      <div class="archives-grid">
+        <div style="grid-column: 1 / -1;">
+          <img class="lockup" src="assets/logos/hard-lockup-light.svg" alt="HaRD">
+          <p><em>Harmonised Research Data</em> provides a specification and Python tools for research data, experimental designs and statistical results. Researchers can use it for individual studies or build their own harmonised archives.</p>
+          <div class="inline-links">
+            <a href="https://github.com/brain-body-cognition/hard">Specification &amp; tools</a>
+            <a href="https://github.com/brain-body-cognition/hard/releases">Releases</a>
+          </div>
+        </div>
+        <div id="hera">
+          <img class="lockup" src="assets/logos/hera-lockup-light.svg" alt="HERA">
+          <p><em>Harmonised Eye-tracking &amp; Reading Archive</em> brings together reading corpora and experiments across languages, linking readers, text, fixations, linguistic characteristics and experimental outcomes.</p>
+          <div class="inline-links">
+            <a href="https://huggingface.co/datasets/brain-body-cognition/hera">Public dataset</a>
+            <a href="https://github.com/brain-body-cognition/hera">GitHub</a>
+          </div>
+        </div>
+        <div>
+          <img class="lockup" src="assets/logos/harp-lockup-light.svg" alt="HARP">
+          <p><em>Harmonised Archive of Respiratory Physiology</em> brings together human breathing recordings from physiological and cognitive studies, linking waveforms, breaths, experimental tasks and behavioural results.</p>
+          <div class="inline-links">
+            <a href="https://huggingface.co/datasets/brain-body-cognition/harp-public">Public dataset</a>
+            <a href="https://github.com/brain-body-cognition/harp">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <p>Both archives share redistributable datasets and provide tools for incorporating additional studies locally where researchers have the appropriate access.</p>
       <div class="feature-row">
         <div>
           <img class="lockup" src="assets/logos/genma-lockup-light.svg" alt="GenMA">
-          <p>GenMA models how scientific evidence is generated, from measurement and experimental design through statistical analysis, reporting and publication selection. The Python package currently focuses on synthesising experimental effects across independent-groups, repeated-measures and factorial designs. It provides Bayesian model averaging, participant-level simulation, statistical power and replication prediction.</p>
+          <p>GenMA (Generative Meta-Analysis) models how an underlying scientific effect generates the evidence reported by experiments. It accounts for experimental design, measurement, statistical analysis and publication selection, and can read and write HaRD-compatible results.</p>
           <div class="inline-links">
             <a href="https://brain-body-cognition.github.io/genma-lab/">GenMA Lab</a>
             <a href="https://github.com/brain-body-cognition/GenMA">GitHub</a>
-            <a href="https://brain-body-cognition.github.io/outputs/genma/">Software record &amp; DOI</a>
+            <a href="https://brain-body-cognition.github.io/outputs/genma/">Software record</a>
           </div>
         </div>
         <a class="feature-media" href="https://brain-body-cognition.github.io/genma-lab/#publication-bias" aria-label="Open GenMA Lab publication bias view">
@@ -136,20 +170,6 @@
         </a>
       </div>
 
-      <div class="archives-grid">
-        <div>
-          <img class="lockup" src="assets/logos/harp-lockup-light.svg" alt="HARP">
-          <p><em>Harmonised Archive of Respiratory Physiology</em>: Parquet, DuckDB, and BIDS-physio archive unifying open and local-completion respiratory cohorts with queryable study designs and machine-checked errata.</p>
-          <div class="inline-links">
-            <a href="https://huggingface.co/datasets/brain-body-cognition/harp-public">Public dataset</a>
-            <a href="https://github.com/brain-body-cognition/harp">GitHub</a>
-          </div>
-        </div>
-        <div id="hera">
-          <img class="lockup" src="assets/logos/hera-lockup-light.svg" alt="HERA">
-          <p><em>Harmonised Eye-tracking &amp; Reading Archive</em>: companion Parquet and DuckDB archive unifying reading eye-movement corpora, lexical norms, and study designs across R, Python, and Julia (public release in preparation).</p>
-        </div>
-      </div>
     </section>
 
     <section class="section">

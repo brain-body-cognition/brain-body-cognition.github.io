@@ -339,6 +339,16 @@ footer h2 {
 }
 footer p { margin: 3px 0; font-size: 0.94rem; }
 footer .inline-links { margin-top: 14px; }
+.contact-person { display: flex; align-items: flex-start; gap: 16px; }
+.contact-portrait { flex: 0 0 88px; }
+.contact-portrait img { display: block; width: 88px; height: 88px; object-fit: cover; border-radius: 6px; }
+.contact-details { min-width: 0; }
+.contact-details .inline-links { flex-wrap: wrap; }
+@media (max-width: 480px) {
+  .contact-person { gap: 12px; }
+  .contact-portrait { flex-basis: 68px; }
+  .contact-portrait img { width: 68px; height: 68px; }
+}
 .hull-lockup {
   display: block;
   height: 52px;

@@ -266,6 +266,9 @@ a:hover {
   font-size: 0.88rem;
   font-weight: 500;
 }
+.feature-demo { margin: 0; min-width: 0; }
+.feature-demo figcaption { font-size: 0.875rem; line-height: 1.5; margin-top: 12px; color: var(--muted); }
+.feature-demo figcaption a { font-weight: 600; }
 .feature-media {
   display: block;
   border-radius: 6px;

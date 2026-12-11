@@ -90,18 +90,20 @@
       <div class="feature-row">
         <div>
           <img class="lockup" src="assets/logos/phrenic-lockup-light.svg" alt="phrenic">
-          <p>Direct respiratory landmark, pause, and event detection with HTML quality reports, paired with mechanistic forward modelling across physiological sensors and an interactive browser simulator installable as an offline web app (PWA).</p>
+          <p>Python tools for detecting respiratory cycles and events in physiological recordings, and modelling how lung and chest-wall mechanics generate signals measured by different sensors.</p>
           <div class="inline-links">
-            <a href="https://brain-body-cognition.github.io/phrenic/">phrenic Lab</a>
-            <a href="https://brain-body-cognition.github.io/phrenic/docs/detection/">phrenic detect</a>
-            <a href="https://brain-body-cognition.github.io/phrenic/docs/">Docs</a>
             <a href="https://github.com/brain-body-cognition/phrenic">GitHub</a>
+            <a href="https://github.com/brain-body-cognition/phrenic/releases">Releases</a>
+            <a href="https://brain-body-cognition.github.io/phrenic/docs/">Documentation</a>
             <a href="https://pypi.org/project/phrenic/">PyPI</a>
           </div>
         </div>
+        <figure class="feature-demo">
         <a class="feature-media" href="https://brain-body-cognition.github.io/phrenic/#mode=lab" aria-label="Open phrenic Lab Monitors view">
           <img src="assets/phrenic-web-lab.png" alt="phrenic Lab Monitors view showing live respiratory, capnography, and ECG waveforms beside 3D lungs and loops" loading="lazy">
         </a>
+        <figcaption><a href="https://brain-body-cognition.github.io/phrenic/">phrenic Lab</a>. Explore how breathing mechanics change the signals recorded by respiratory and cardiac sensors in an interactive simulator.</figcaption>
+        </figure>
       </div>
 
       <div class="feature-row">
@@ -109,31 +111,33 @@
           <img class="lockup" src="assets/logos/neuroresp-lockup-light.svg" alt="neuroresp">
           <p>Python toolkit for recovering breathing indirectly from brain scans and pulse sensors (fMRI, MEG, fNIRS, and PPG) and removing respiratory artefacts from neuroimaging data.</p>
           <div class="inline-links">
-            <a href="https://brain-body-cognition.github.io/neuroresp/">Docs</a>
-            <a href="https://brain-body-cognition.github.io/neuroresp/explainers/respiratory-motion/">Motion Explainer</a>
             <a href="https://github.com/brain-body-cognition/neuroresp">GitHub</a>
+            <a href="https://github.com/brain-body-cognition/neuroresp/releases">Releases</a>
+            <a href="https://brain-body-cognition.github.io/neuroresp/">Documentation</a>
             <a href="https://pypi.org/project/neuroresp/">PyPI</a>
-            <a href="https://doi.org/10.5281/zenodo.24832244">Zenodo DOI</a>
           </div>
         </div>
+        <figure class="feature-demo">
         <a class="feature-media" href="https://brain-body-cognition.github.io/neuroresp/" aria-label="Explore neuroresp documentation">
           <img src="assets/neuroresp-real-overlays.png" alt="Real human recordings comparing 7T fMRI, single-band TR 2.0 s fMRI, and ECG-derived breathing against direct belts and CO2" loading="lazy">
         </a>
+        <figcaption>Breathing recovered from brain scans and cardiac recordings. The <a href="https://brain-body-cognition.github.io/neuroresp/explainers/respiratory-motion/">respiratory motion explainer</a> illustrates how breathing affects fMRI motion estimates.</figcaption>
+        </figure>
       </div>
 
     </section>
 
     <section class="section" id="research-infrastructure">
       <div class="section-head">
-        <h2>Research infrastructure</h2>
+        <h2>Research infrastructure and metascience</h2>
       </div>
-      <p>Scientific evidence takes many forms, from eye movements and respiratory waveforms to participant responses and results reported in papers. These projects share a common research data specification so that evidence can be preserved, reanalysed and synthesised across studies.</p>
+      <p>How can we build scientific knowledge across experiments rather than repeatedly starting from scratch? We develop shared formats and archives for research data, and statistical methods that use the evidence those experiments produce. Together, these projects make it possible to revisit findings, test alternative explanations and synthesise results across studies.</p>
       <div class="archives-grid">
         <div style="grid-column: 1 / -1;">
           <img class="lockup" src="assets/logos/hard-lockup-light.svg" alt="HaRD">
           <p><em>Harmonised Research Data</em> provides a specification and Python tools for research data, experimental designs and statistical results. Researchers can use it for individual studies or build their own harmonised archives.</p>
           <div class="inline-links">
-            <a href="https://github.com/brain-body-cognition/hard">Specification &amp; tools</a>
+            <a href="https://github.com/brain-body-cognition/hard">GitHub</a>
             <a href="https://github.com/brain-body-cognition/hard/releases">Releases</a>
           </div>
         </div>
@@ -141,16 +145,18 @@
           <img class="lockup" src="assets/logos/hera-lockup-light.svg" alt="HERA">
           <p><em>Harmonised Eye-tracking &amp; Reading Archive</em> brings together reading corpora and experiments across languages, linking readers, text, fixations, linguistic characteristics and experimental outcomes.</p>
           <div class="inline-links">
-            <a href="https://huggingface.co/datasets/brain-body-cognition/hera">Public dataset</a>
             <a href="https://github.com/brain-body-cognition/hera">GitHub</a>
+            <a href="https://github.com/brain-body-cognition/hera/releases">Releases</a>
+            <a href="https://huggingface.co/datasets/brain-body-cognition/hera">Public dataset</a>
           </div>
         </div>
         <div>
           <img class="lockup" src="assets/logos/harp-lockup-light.svg" alt="HARP">
           <p><em>Harmonised Archive of Respiratory Physiology</em> brings together human breathing recordings from physiological and cognitive studies, linking waveforms, breaths, experimental tasks and behavioural results.</p>
           <div class="inline-links">
-            <a href="https://huggingface.co/datasets/brain-body-cognition/harp-public">Public dataset</a>
             <a href="https://github.com/brain-body-cognition/harp">GitHub</a>
+            <a href="https://github.com/brain-body-cognition/harp/releases">Releases</a>
+            <a href="https://huggingface.co/datasets/brain-body-cognition/harp-public">Public dataset</a>
           </div>
         </div>
       </div>
@@ -160,14 +166,16 @@
           <img class="lockup" src="assets/logos/genma-lockup-light.svg" alt="GenMA">
           <p>GenMA (Generative Meta-Analysis) models how an underlying scientific effect generates the evidence reported by experiments. It accounts for experimental design, measurement, statistical analysis and publication selection, and can read and write HaRD-compatible results.</p>
           <div class="inline-links">
-            <a href="https://brain-body-cognition.github.io/genma-lab/">GenMA Lab</a>
             <a href="https://github.com/brain-body-cognition/GenMA">GitHub</a>
-            <a href="https://brain-body-cognition.github.io/outputs/genma/">Software record</a>
+            <a href="https://github.com/brain-body-cognition/GenMA/releases">Releases</a>
           </div>
         </div>
+        <figure class="feature-demo">
         <a class="feature-media" href="https://brain-body-cognition.github.io/genma-lab/#publication-bias" aria-label="Open GenMA Lab publication bias view">
           <img src="assets/genma-lab.png" alt="GenMA Lab publication bias view comparing conventional and modified standard errors in the same simulated paired experiments" loading="lazy">
         </a>
+        <figcaption><a href="https://brain-body-cognition.github.io/genma-lab/">GenMA Lab</a>. An interactive teaching and research simulator for exploring how experimental design, estimation and selective publication shape evidence in meta-analysis.</figcaption>
+        </figure>
       </div>
 
     </section>
